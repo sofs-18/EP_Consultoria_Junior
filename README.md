@@ -1,4 +1,4 @@
-# EP_Consultoria_Junior
+
 <!-- Quando o logo estiver no repositório, descomente a linha abaixo:
 <p align="center"><img src="docs/assets/logo-ep.png" alt="Logo EP Júnior" width="160"></p>
 -->
