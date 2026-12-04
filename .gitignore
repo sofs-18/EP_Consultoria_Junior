@@ -1,0 +1,65 @@
+# ==========================================
+# Segredos e configurações locais
+# NUNCA subir para o GitHub
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# Dados reais (LGPD)
+# Planilhas, exportações e backups com dados dos integrantes ou da EP
+# ==========================================
+dados/
+dados-reais/
+backups/
+*.sql
+*.dump
+*.backup
+*.csv
+*.xlsx
+*.xls
+
+# ==========================================
+# Node / dependências
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ==========================================
+# Builds
+# ==========================================
+dist/
+build/
+out/
+.next/
+coverage/
+*.tsbuildinfo
+
+# ==========================================
+# Logs e temporários
+# ==========================================
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# Editores e sistema operacional
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
