@@ -7,7 +7,7 @@ Este sistema guarda **dados pessoais reais** dos integrantes da EP Consultoria J
 Encontrou uma vulnerabilidade, um vazamento de dados ou uma senha/chave exposta no repositório?
 
 1. **Não abra uma issue pública** e não comente o problema em lugares abertos.
-2. Envie um e-mail para **[preencher: e-mail da responsável pelo projeto]** com:
+2. Envie um e-mail para **[alexandra.os.dev@gmail.com]** com:
    - o que você encontrou;
    - onde está (arquivo, tela ou funcionalidade);
    - como reproduzir, se souber;
